@@ -1,12 +1,12 @@
 {
-  "versionCode": 135,
-  "versionName": "4.14",
-  "apkUrl": "gem-gallery-v4.14.apk",
-  "sha256": "9be71a60149c18767d1373171fd1b44fea5d7f80cd219ede088b00b7165285d9",
-  "sizeBytes": 1189974,
+  "versionCode": 136,
+  "versionName": "4.15",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.15.apk",
+  "sha256": "243b697d858b8b016ba03acf42deec634d3f1d1d3f8f8e89073371de1b52f8bc",
+  "sizeBytes": 1202262,
   "changelog": [
-    "桌面小组件保留所选照片的原始文件，按桌面尺寸生成高清显示图。",
-    "支持多个小组件分别换图、调整大小、铺满裁剪或完整显示。",
-    "旧版小组件如仍模糊，请点击组件重新选择一次原图。"
+    "新增「下载管理中心」：设置中查看下载进度、暂停、继续、失败重试，并可清除已完成任务",
+    "设置新增「应用图标」：从相册选择任意图片生成自定义桌面图标，支持添加多个、添加到桌面与删除",
+    "升级至 v4.15，保留原有照片保存、软件更新与外观设置功能"
   ]
 }
