@@ -1,15 +1,12 @@
 {
-  "versionCode": 150,
-  "versionName": "4.29",
-  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.29.apk",
-  "sha256": "fd454f919493c08aa16beaed04f63b21d23f1a528bdf70c2d0015bf3b64e1ec6",
-  "sizeBytes": 1440152,
+  "versionCode": 151,
+  "versionName": "4.30",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.30.apk",
+  "sha256": "6354ac0bcdcae4d02b0e0b1e416224a365041de553efd20a965c83956c166ea2",
+  "sizeBytes": 1444248,
   "changelog": [
-    "全屏播放器将三个播放键合并为一条玻璃导航栏，四个快捷操作合并为另一条。轻点执行操作，滑动预览高亮。",
-    "图片预览页与首页共用同款迷你播放器，支持上滑打开全屏播放器。音乐与播放弹窗、首页迷你播放条和全屏播放器跟随高级玻璃设置，减少歌名和进度条重影。",
-    "修复逐层退出设置时背景模糊程度改变的问题，移除高级玻璃效果页多余的外观按钮。",
-    "播放器弹窗跟随高级玻璃设置，关联照片列表新增缩略图。预览图仅在已收藏或已关联时自动用作背景。",
-    "切歌时优先显示新歌关联照片，避免自动换图跳过关联照片或退回进入播放器时的预览图。",
-    "修复播放状态与按钮不同步的问题，避免切歌时重复加载同一张图片或闪出浅色占位图。"
+    "已开启 QQ 音乐联动并授权时，回到相册可自动重连媒体会话。",
+    "提高全屏播放器两排玻璃控件的对比度。",
+    "大图预览独立加载高清图片，避免长期停留在缩略图。"
   ]
 }
