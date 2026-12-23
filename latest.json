@@ -1,12 +1,10 @@
 {
-  "versionCode": 151,
-  "versionName": "4.30",
-  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.30.apk",
-  "sha256": "6354ac0bcdcae4d02b0e0b1e416224a365041de553efd20a965c83956c166ea2",
+  "versionCode": 152,
+  "versionName": "4.31",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.31.apk",
+  "sha256": "40127bf2083bbd2d96d9d9e11212b2a8d8e28a2ad1f71d9b55a7765175b4020c",
   "sizeBytes": 1444248,
   "changelog": [
-    "已开启 QQ 音乐联动并授权时，回到相册可自动重连媒体会话。",
-    "提高全屏播放器两排玻璃控件的对比度。",
-    "大图预览独立加载高清图片，避免长期停留在缩略图。"
+    "调整全屏播放器两排玻璃控制栏和按压高亮的底色，降低深色遮挡，保留背景细节。"
   ]
 }
