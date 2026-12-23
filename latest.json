@@ -1,10 +1,12 @@
 {
-  "versionCode": 152,
-  "versionName": "4.31",
-  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.31.apk",
-  "sha256": "40127bf2083bbd2d96d9d9e11212b2a8d8e28a2ad1f71d9b55a7765175b4020c",
+  "versionCode": 153,
+  "versionName": "4.32",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.32.apk",
+  "sha256": "43662b98ce16952c20be2a4765b5aa8ef71bb8b85815eefd4820b0e781502d78",
   "sizeBytes": 1444248,
   "changelog": [
-    "调整全屏播放器两排玻璃控制栏和按压高亮的底色，降低深色遮挡，保留背景细节。"
+    "新增「清晰设置」：设置中心及子页改用独立阅读纸面，弹窗背景透明度 100% 时仍保持可读。",
+    "打开设置时对底层页面做强模糊与固定暗罩，设置列表改为分组纸面卡片，放大标题并加深副标题。",
+    "导航栏、浮层和普通弹窗继续跟随高级玻璃参数保持通透。"
   ]
 }
