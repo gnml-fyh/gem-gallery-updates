@@ -1,10 +1,12 @@
 {
-  "versionCode": 166,
-  "versionName": "4.46",
-  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.46.apk",
-  "sha256": "4479894ef5bc0166cd2e827aa9c42a0d78946b3044e86f1f390d4173aca5ecf5",
-  "sizeBytes": 1464728,
+  "versionCode": 172,
+  "versionName": "4.52",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.52.apk",
+  "sha256": "6b5992207c7147fa0e4e8bbf52469dace5e77f78aeb748a1910210c4aee07c6c",
+  "sizeBytes": 1505688,
   "changelog": [
-    "版本名称调整为 v4.46，功能与 v4.45 一致。"
+    "预览页的「更多操作」改为底部玻璃菜单，分享、复制和壁纸选项分组显示，支持下滑关闭。",
+    "播放器支持收起面板、预览拖动进度和切换写真时自动居中人物。可在「更多」中设置动态写真、轮播间隔和睡眠定时。",
+    "支持读取 QQ 音乐提供的同步歌词或导入本地 LRC 文件。三行歌词突出当前行，记住显示开关状态，并与播放面板共用玻璃效果。"
   ]
 }
