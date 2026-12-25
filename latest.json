@@ -1,11 +1,11 @@
 {
-    "versionCode":  164,
-    "versionName":  "4.43",
-    "apkUrl":  "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.43.apk",
-    "sha256":  "2b4a0b723dd1096aadbe1fc2ecda9031d74c63793cea8f5c7c31ebc283620db6",
-    "sizeBytes":  1464728,
-    "changelog":  [
-                      "首页布局与可读性优化：底部悬浮播放条与操作栏开启磨砂并增加安全底色保底和底部渐变遮罩，避免高透明下背景文字穿字；顶部来源切换胶囊增加右侧渐隐提示；照片网格统一为 centerCrop 规整裁剪；隐藏多余系统滚动条并对齐时间轴滑块。",
-                      "紫棋时光「展开全文 / 收起」改用矢量箭头与 180° 旋转动画并增加独立对比描边；设置首页换用统一矢量图标并将关闭按钮移至右上角，二级设置页补齐左上角返回与右上角关闭；高级玻璃页滑杆收入分组卡片、百分比右对齐，更新频率升级为带选中态的分段切换器。版本 4.43（164）。"
-                  ]
+  "versionCode": 162,
+  "versionName": "4.41",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.41.apk",
+  "sha256": "e85337de33935ec943882213f218b78fd232e160de4558e0ac56122901604d12",
+  "sizeBytes": 1456536,
+  "changelog": [
+    "设置界面质感优化：分组卡片描边与填充透明度分离，浅色使用细墨色边、深色使用浅纸色边，高透明度下仍能辨认边界；按压强调色与键盘焦点描边保留。",
+    "设置首页外观摘要显示当前主题、导航和弹窗透明度，音乐摘要显示联动状态；分组标题/摘要调至 13sp，设置行触控高度 72dp、图标 42dp、分割线对齐文字列；高级玻璃页将导航/弹窗说明就近放置，折射与边框分组，并明确“恢复全部玻璃默认值”。全量 Robolectric 448 项通过，HONOR 200 / Android 17 覆盖安装验证且保留原设置；版本 4.41（162）。"
+  ]
 }
