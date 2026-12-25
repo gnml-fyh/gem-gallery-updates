@@ -1,11 +1,10 @@
 {
-    "versionCode":  164,
-    "versionName":  "4.43",
-    "apkUrl":  "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.43.apk",
-    "sha256":  "dcce65eec1cdb21fe1d3cde19647885ad236566eb5c3e0bb6843eaf90d52ebf7",
-    "sizeBytes":  1464728,
-    "changelog":  [
-                      "首页布局与可读性优化：底部操作栏与悬浮播放条保持通透玻璃效果（无磨砂与渐变遮罩）；顶部来源切换胶囊增加右侧渐隐提示；照片网格统一为 centerCrop 规整裁剪；隐藏多余系统滚动条并对齐时间轴滑块。",
-                      "紫棋时光「展开全文 / 收起」改用矢量箭头与 180° 旋转动画并增加独立对比描边；设置首页换用统一矢量图标并将关闭按钮移至右上角，二级设置页补齐左上角返回与右上角关闭；高级玻璃页滑杆收入分组卡片、百分比右对齐，更新频率升级为带选中态的分段切换器。版本 4.43（164）。"
-                  ]
+  "versionCode": 166,
+  "versionName": "4.46",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.46.apk",
+  "sha256": "4479894ef5bc0166cd2e827aa9c42a0d78946b3044e86f1f390d4173aca5ecf5",
+  "sizeBytes": 1464728,
+  "changelog": [
+    "版本名称调整为 v4.46，功能与 v4.45 一致。"
+  ]
 }
