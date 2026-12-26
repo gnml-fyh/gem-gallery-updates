@@ -1,12 +1,12 @@
 {
-  "versionCode": 175,
-  "versionName": "4.55",
-  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.55.apk",
-  "sha256": "5b5dfb202735eaec7e73144381adb934c218f7172ebfa23b92aafd279bb99473",
-  "sizeBytes": 1517976,
+  "versionCode": 178,
+  "versionName": "4.58",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.58.apk",
+  "sha256": "b1c4780004685e8811672c071b28ba0f26746b2dcf9809b6d610caeaa426ce1d",
+  "sizeBytes": 1526168,
   "changelog": [
-    "作品详情改为可拖动的底部玻璃面板：上滑展开、下滑关闭，查看详情时仍保留当前作品预览。",
-    "展示作品缩略图、作者、来源与发布时间，以及文件大小、分辨率、格式、实况与视频等媒体参数，支持复制参数和链接。",
-    "原帖文案支持展开全文、收起与一键复制，底部提供「打开原帖」和「分享作品」。"
+    "音乐播放器支持全屏和横竖屏切换。默认闲置 10 秒后收起控件，歌词保持显示，轻点空白处即可恢复。",
+    "横屏时左侧显示播放控件或 3D 粒子专辑封面，右侧显示歌词。横竖屏分别记住歌词位置和大小。",
+    "可在播放设置中开启「粒子随音乐律动」。此功能需麦克风权限，仅分析系统播放频谱，不采集麦克风声音，不保存音频。"
   ]
 }
