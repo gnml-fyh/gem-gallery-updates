@@ -1,12 +1,13 @@
 {
-  "versionCode": 178,
-  "versionName": "4.58",
-  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.58.apk",
-  "sha256": "b1c4780004685e8811672c071b28ba0f26746b2dcf9809b6d610caeaa426ce1d",
-  "sizeBytes": 1526168,
+  "versionCode": 180,
+  "versionName": "4.60",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.60.apk",
+  "sha256": "c4ac687eb1f28bcb810a8c374807c0ed77252f505b0285f53a5b925c80a182d3",
+  "sizeBytes": 1550744,
   "changelog": [
-    "音乐播放器支持全屏和横竖屏切换。默认闲置 10 秒后收起控件，歌词保持显示，轻点空白处即可恢复。",
-    "横屏时左侧显示播放控件或 3D 粒子专辑封面，右侧显示歌词。横竖屏分别记住歌词位置和大小。",
-    "可在播放设置中开启「粒子随音乐律动」。此功能需麦克风权限，仅分析系统播放频谱，不采集麦克风声音，不保存音频。"
+    "横屏粒子封面改用 GPU 渲染，支持手指拨动、松手回聚和切歌时的爆散重组。",
+    "新增专辑流光背景和实时音乐频谱，可选择仅横屏或横竖屏显示。频谱需要麦克风权限，仅分析系统播放声音，不保存音频。",
+    "歌词支持逐字高亮和自动避开人脸。增强 LRC 按逐字时间戳显示，普通 LRC 按行时长估算。",
+    "新增 3D 景深写真和陀螺仪视差，轻轻倾斜手机即可体验前后景移动。各项效果可在播放设置中调整。"
   ]
 }
