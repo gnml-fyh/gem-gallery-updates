@@ -1,13 +1,11 @@
 {
-  "versionCode": 186,
-  "versionName": "4.66",
-  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.66.apk",
-  "sha256": "a7775e752e1307feefc190726bd7f99f44e59cd4d413b81b3af946761943a15f",
+  "versionCode": 188,
+  "versionName": "4.68",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.68.apk",
+  "sha256": "bf8ba4b5a51d0634fd19a913aabb2fcb43227bf8277de8b47033b410ed82cfc9",
   "sizeBytes": 1554840,
   "changelog": [
-    "播放器根据横竖屏和照片比例优先选择能铺满屏幕的收藏写真。自动轮播会跳过不合适的照片，手动换写真仍可查看全部。",
-    "没有合适的写真时，用同一张照片的柔焦背景填充空白，避免过度裁切或拉伸。",
-    "修复横屏滑动专辑粒子时出现黑色圆盘的问题，调整播放面板和歌词布局，放大播放与切歌按钮，长歌名自动适配字号。",
-    "修复搜索框文字重影，新增一键清空，提高搜索和收藏页面弹窗的文字对比度。"
+    "「紫棋时光」的「换一张」仅从当前选图范围内选择邓紫棋本人或工作室的微博照片。没有符合条件的新照片时，保留当前图片并提示。",
+    "修复预览翻页后收藏星标未更新的问题。滑动或点击上下张按钮后，收藏和取消收藏都只作用于当前图片。"
   ]
 }
