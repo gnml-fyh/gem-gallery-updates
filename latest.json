@@ -1,11 +1,11 @@
 {
-  "versionCode": 188,
-  "versionName": "4.68",
-  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.68.apk",
-  "sha256": "bf8ba4b5a51d0634fd19a913aabb2fcb43227bf8277de8b47033b410ed82cfc9",
-  "sizeBytes": 1554840,
+  "versionCode": 191,
+  "versionName": "4.71",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.71.apk",
+  "sha256": "6670c22ddbad72cac9e586dfd32ab2894b591e62cd8dbf289711ea8d4b194270",
+  "sizeBytes": 1558936,
   "changelog": [
-    "「紫棋时光」的「换一张」仅从当前选图范围内选择邓紫棋本人或工作室的微博照片。没有符合条件的新照片时，保留当前图片并提示。",
-    "修复预览翻页后收藏星标未更新的问题。滑动或点击上下张按钮后，收藏和取消收藏都只作用于当前图片。"
+    "「换一张」也按横竖屏比例筛选：横屏只切换横向合适的写真，竖屏只切换竖向合适的写真。",
+    "当前方向没有可切换的合适写真时会保持当前画面并提示，不再轮播到比例不匹配的照片。"
   ]
 }
