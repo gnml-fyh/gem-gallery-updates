@@ -1,12 +1,12 @@
 {
-  "versionCode": 192,
-  "versionName": "4.72",
-  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.72.apk",
-  "sha256": "2f8d059efef4a1c8e4dc55ceccc6faad77a0e89f9ed5839d38e4f99bfc4df5e6",
-  "sizeBytes": 1563032,
+  "versionCode": 194,
+  "versionName": "4.74",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.74.apk",
+  "sha256": "420d4f28328f9db50f5bfc78e9c73ab0ac31d8849553813257a0014a01cd5e20",
+  "sizeBytes": 1571224,
   "changelog": [
-    "新增演唱会模式。在播放器「更多」中开启，收起控件后，舞台光束随低音摆动，星光随高音闪烁。支持横竖屏。",
-    "新增歌曲专属写真集。点击「写真集」为当前歌曲选择多张照片，播放时按点选顺序轮播，暂停音乐时停止切换。原有单张关联继续保留。",
-    "写真集默认每 15 秒换一张，自动跳过不适合当前屏幕比例的照片。可在播放设置中调整轮播间隔或关闭轮播。"
+    "长按歌曲标题栏可拖动音乐控制面板。横竖屏分别记住位置，重新打开播放器后仍会保留。",
+    "横屏收起控件后，长按专辑粒子可拖动位置，直接滑动仍可旋转粒子。优化了粒子边缘渐隐和浅色写真上的玻璃面板可读性。",
+    "新增「人物智能避让」，在本机识别写真中的主要人脸，让歌词、控制面板和横屏粒子尽量避开面部。手动位置优先，可在「更多」中分别恢复面板和粒子的自动位置。"
   ]
 }
