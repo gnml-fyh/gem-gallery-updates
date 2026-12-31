@@ -1,12 +1,11 @@
 {
-  "versionCode": 194,
-  "versionName": "4.74",
-  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.74.apk",
-  "sha256": "420d4f28328f9db50f5bfc78e9c73ab0ac31d8849553813257a0014a01cd5e20",
-  "sizeBytes": 1571224,
+  "versionCode": 197,
+  "versionName": "4.77",
+  "apkUrl": "https://raw.githubusercontent.com/gnml-fyh/gem-gallery-updates/main/gem-gallery-v4.77.apk",
+  "sha256": "039361f6223f7bee3db307bdd8c1c579945aa0bf49301dca8cb126759a3c2c14",
+  "sizeBytes": 1575320,
   "changelog": [
-    "长按歌曲标题栏可拖动音乐控制面板。横竖屏分别记住位置，重新打开播放器后仍会保留。",
-    "横屏收起控件后，长按专辑粒子可拖动位置，直接滑动仍可旋转粒子。优化了粒子边缘渐隐和浅色写真上的玻璃面板可读性。",
-    "新增「人物智能避让」，在本机识别写真中的主要人脸，让歌词、控制面板和横屏粒子尽量避开面部。手动位置优先，可在「更多」中分别恢复面板和粒子的自动位置。"
+    "新增歌曲专属舞台。在播放器「更多」中为每首歌单独设置写真集、歌词样式、横竖屏布局、粒子动效和舞台灯光，切歌时自动切换。",
+    "修复展开播放面板后歌词无法回到原位的问题。面板显示时歌词临时避让，收起后恢复手动位置和大小。"
   ]
 }
